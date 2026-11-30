@@ -1,0 +1,34 @@
+{
+ "adress": "Emmylundsvägen 1 / 1620",
+ "bildFiler": [
+  {
+   "fil": "media/images/33c957feb0f36111d3d98c27adf55e4a81c0cd65.jpg",
+   "text": null
+  },
+  {
+   "fil": "media/images/20eac38ed4fe9ab2031931818e70c3d594073e40.jpg",
+   "text": "pax_zoom_in_full"
+  }
+ ],
+ "deadline": "2026-12-03T10:00",
+ "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=65796a52614449414a526c636f643666674169575850327663314e4450504a3854356f6e6937356a704c493d",
+ "hiss": "Ja",
+ "hyra": "4 713",
+ "inflyttningDatum": "2027-01-16",
+ "kartURL": "https://maps.google.se/?q=Emmylundsv%C3%A4gen+1+%2F+1620%2CSolna",
+ "key": "5201-0107-024__2026-11-30",
+ "lat": 59.3479926,
+ "lon": 18.0012792,
+ "objektNr": "5201-0107-024",
+ "omrade": "Pax",
+ "omradeKod": "Pax",
+ "planlosningFil": "media/floorplans/5201-0107-024.pdf",
+ "planlosningUrl": "https://sssb.bim.cloud/HopaGetView4Object?CN=fmo_rentobj_i&FN=rentobj_id&SMP1=100&OF=PDF&TID=78&LN=Objektmarkering&psetId=14&MM1=1&MM2=0&DFS=0&MV=1&HLI1=0&FV=5201-0107-024",
+ "publiceratDatum": "2026-11-30",
+ "publiceringstexter": "<div class=\"Publiceringstext FT WEBBFTPU\"><h4>Viktig information gällande angiven hyra</h4>Hyran som anges i annonsen är 2026 års hyresnivå. Förhandlingar gällande 2027 års hyresnivå pågår.</div>\n",
+ "sistSedd": "2026-11-30T23:34:00+01:00",
+ "typ": "Rum i korridor",
+ "typOvergripande": "Studentrum",
+ "vaning": "6",
+ "yta": 18
+}
