@@ -10,6 +10,7 @@
    "text": "idun_zoom_in_full"
   }
  ],
+ "bokadStatus": "Denna bostad har bokats av 17 personer, varav den med flest ködagar just nu har 1567 ködagar.",
  "deadline": "2026-11-30T16:00",
  "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=67516d6d3934786a557362754577673833386d655779414f4f455266795938626f4561615757685542784d3d",
  "hiss": "Ja",
@@ -27,6 +28,11 @@
  "publiceratDatum": "2026-11-26",
  "publiceringstexter": "<div class=\"Publiceringstext FT WEBBFTPU\"><h4>Viktig information gällande angiven hyra</h4>Hyran som anges i annonsen är 2026 års hyresnivå. Förhandlingar gällande 2027 års hyresnivå pågår.</div>\n<div class=\"Publiceringstext FT WEBBFTPU\"><h4>Viktigt att ta del av innan du bokar</h4>I den här bostaden kan du bo i max 4 år, men du kan behöva flytta tidigare eftersom vi planerar att renovera och stambyta fastigheten. Du behöver därför signera ett avstående från besittningsskydd i samband med signeringen av detta hyresavtal. Det är viktigt att du läser informationen under <a href=\"https://www.sssb.se/nyheter/stambyte-renovering-och-besittningsskydd-pa-idun/\">Stambyte, renovering och besittningsskydd på Idun</a> och <a href=\"https://www.sssb.se/vara-olika-hyresavtal/\">Våra olika typer av hyresavtal</a>.</div>\n<div class=\"Publiceringstext BG WEBBBGPU\"><strong>Förråd saknas till bostaden.</strong><br></br></div>\n<div class=\"Publiceringstext OBJ WEBBOBJPU\">Förråd saknas till bostaden.</div>\n",
  "sistSedd": "2026-11-30T09:27:33+01:00",
+ "slutresultat": {
+  "antal_sokande": 17,
+  "kodagar": 1567,
+  "ts": "2026-11-30T15:59:55+01:00"
+ },
  "typ": "1 rum & pentry",
  "typOvergripande": "Studentetta",
  "vaning": "2",
