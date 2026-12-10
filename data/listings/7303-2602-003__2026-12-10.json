@@ -1,0 +1,34 @@
+{
+ "adress": "Professorsslingan 33 / 1003",
+ "bildFiler": [
+  {
+   "fil": "media/images/689ad032b202906e415b6ca18310d4e7b967fc87.jpg",
+   "text": null
+  },
+  {
+   "fil": "media/images/8cbde0d99a562eb49d312af5cc40eafe9701ed84.jpg",
+   "text": "lappkarrsberget_zoom_out_3_full"
+  }
+ ],
+ "deadline": "2026-12-14T16:00",
+ "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=4b68556973556d5a6c366d362b45524433354c593035423946745372327570457a6a5a6978734639616f413d",
+ "hiss": "Ja",
+ "hyra": "14 425",
+ "inflyttningDatum": "2027-01-01",
+ "kartURL": "https://maps.google.se/?q=Professorsslingan+33+%2F+1003%2CStockholm",
+ "key": "7303-2602-003__2026-12-10",
+ "lat": 59.369798,
+ "lon": 18.0662481,
+ "objektNr": "7303-2602-003",
+ "omrade": "Lappkärrsberget",
+ "omradeKod": "Lappis",
+ "planlosningFil": "media/floorplans/7303-2602-003.pdf",
+ "planlosningUrl": "https://sssb.bim.cloud/HopaGetView4Object?CN=fmo_rentobj_i&FN=rentobj_id&SMP1=100&OF=PDF&TID=78&LN=Objektmarkering&psetId=14&MM1=1&MM2=0&DFS=0&MV=1&HLI1=0&FV=7303-2602-003",
+ "publiceratDatum": "2026-12-10",
+ "publiceringstexter": "<div class=\"Publiceringstext FT WEBBFTPU\"><h4>Individuell mätning och debitering av el</h4>En schablonkostnad ingår i den angivna hyran och justeras i efterhand utifrån faktisk förbrukning. Läs mer under <a href=\"https://www.sssb.se/elvarmvatten/\">Individuell mätning av varmvatten och el</a>. <br /><br /> <h4>Bredband ingår</h4>Bredband ingår i den angivna hyran. Läs mer under <a href=\"https://www.sssb.se/bredband-och-tv/\">Bredband och TV</a>.</div>\n",
+ "sistSedd": "2026-12-10T10:36:28+01:00",
+ "typ": "4 rum & kök",
+ "typOvergripande": "Studentlägenhet",
+ "vaning": "Bottenvåning",
+ "yta": 88
+}
