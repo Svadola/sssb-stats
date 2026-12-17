@@ -10,6 +10,7 @@
    "text": "jerum_zoom_in_full"
   }
  ],
+ "bokadStatus": "Denna bostad har bokats av 5 personer, varav den med flest ködagar just nu har 164 ködagar.",
  "deadline": "2026-12-17T10:00",
  "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=384366425a5572706f752f6b785633386d4a4139396e773839614b6d674b326e72634a744e314e754667773d",
  "hiss": "Ja",
@@ -27,6 +28,11 @@
  "publiceratDatum": "2026-12-14",
  "publiceringstexter": "",
  "sistSedd": "2026-12-17T03:23:51+01:00",
+ "slutresultat": {
+  "antal_sokande": 7,
+  "kodagar": 164,
+  "ts": "2026-12-17T03:23:51+01:00"
+ },
  "typ": "Rum i korridor",
  "typOvergripande": "Studentrum",
  "vaning": "2",

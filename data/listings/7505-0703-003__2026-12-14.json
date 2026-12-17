@@ -10,6 +10,7 @@
    "text": "lappkarrsberget_zoom_out_3_full"
   }
  ],
+ "bokadStatus": "Denna bostad har bokats av 6 personer, varav den med flest ködagar just nu har 188 ködagar.",
  "deadline": "2026-12-17T10:00",
  "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=446949712f466c552b49377837766e3246654f7452595a5142345730754164676b5654304c6550414974773d",
  "hiss": "Ja",
@@ -27,6 +28,11 @@
  "publiceratDatum": "2026-12-14",
  "publiceringstexter": "",
  "sistSedd": "2026-12-17T03:23:51+01:00",
+ "slutresultat": {
+  "antal_sokande": 8,
+  "kodagar": 188,
+  "ts": "2026-12-17T03:23:51+01:00"
+ },
  "typ": "Rum i korridor",
  "typOvergripande": "Studentrum",
  "vaning": "2",

@@ -1,0 +1,34 @@
+{
+ "adress": "Studentbacken 23 / 1307",
+ "bildFiler": [
+  {
+   "fil": "media/images/e34e98ea05dfc606cf98e4317a6a23ff3dc26fde.jpg",
+   "text": null
+  },
+  {
+   "fil": "media/images/5d1075dce66e19f64bb372323fcb65f3f0d75c67.jpg",
+   "text": "jerum_zoom_in_full"
+  }
+ ],
+ "deadline": "2026-12-21T16:00",
+ "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=596357464a6e3252395245726e544b4c6f70674665764f475a4a6f724172734e714974322b7870344f58303d",
+ "hiss": "Ja",
+ "hyra": "5 104",
+ "inflyttningDatum": "2027-02-01",
+ "kartURL": "https://maps.google.se/?q=Studentbacken+23+%2F+1307%2CStockholm",
+ "key": "1106-2305-011__2026-12-17",
+ "lat": 59.3487421,
+ "lon": 18.0955554,
+ "objektNr": "1106-2305-011",
+ "omrade": "Jerum",
+ "omradeKod": "Jerum",
+ "planlosningFil": "media/floorplans/1106-2305-011.pdf",
+ "planlosningUrl": "https://sssb.bim.cloud/HopaGetView4Object?CN=fmo_rentobj_i&FN=rentobj_id&SMP1=100&OF=PDF&TID=78&LN=Objektmarkering&psetId=14&MM1=1&MM2=0&DFS=0&MV=1&HLI1=0&FV=1106-2305-011",
+ "publiceratDatum": "2026-12-17",
+ "publiceringstexter": "",
+ "sistSedd": "2026-12-17T10:49:45+01:00",
+ "typ": "Rum i korridor",
+ "typOvergripande": "Studentrum",
+ "vaning": "3",
+ "yta": 17
+}

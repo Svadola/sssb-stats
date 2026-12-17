@@ -1,0 +1,34 @@
+{
+ "adress": "Maltgatan 12 / 1115",
+ "bildFiler": [
+  {
+   "fil": "media/images/86284366492f4adbf6c4b7d3f70aa860b19ba019.jpg",
+   "text": null
+  },
+  {
+   "fil": "media/images/20c757a68546ac263b5354e56abdbbd537478b84.jpg",
+   "text": "embla_zoom_in_full"
+  }
+ ],
+ "deadline": "2026-12-21T16:00",
+ "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=517937557735453533422f3141614f6f473941687348715869445178555050383274496f65616d356e4c593d",
+ "hiss": "Ja",
+ "hyra": "11 113",
+ "inflyttningDatum": "2027-02-01",
+ "kartURL": "https://maps.google.se/?q=Maltgatan+12+%2F+1115%2CStockholm",
+ "key": "4415-0103-039__2026-12-17",
+ "lat": 59.3028973,
+ "lon": 18.0976565,
+ "objektNr": "4415-0103-039",
+ "omrade": "Embla",
+ "omradeKod": "Embla",
+ "planlosningFil": "media/floorplans/4415-0103-039.pdf",
+ "planlosningUrl": "https://sssb.bim.cloud/HopaGetView4Object?CN=fmo_rentobj_i&FN=rentobj_id&SMP1=100&OF=PDF&TID=78&LN=Objektmarkering&psetId=14&MM1=1&MM2=0&DFS=0&MV=1&HLI1=0&FV=4415-0103-039",
+ "publiceratDatum": "2026-12-17",
+ "publiceringstexter": "<div class=\"Publiceringstext FT WEBBFTPU\"><h4>Kommande fasadrenovering</h4>Arbetet beräknas påbörjas våren 2027. Mer information kommer  läggas upp under <a href=\"https://www.sssb.se/nyheter/kommande-fasadrenovering-pa-embla/\">Kommande fasadrenovering på Embla</a>. <br /><br /><h4>Individuell mätning och debitering av el</h4>En schablonkostnad ingår i den angivna hyran och justeras i efterhand utifrån faktisk förbrukning. Läs mer under <a href=\"https://www.sssb.se/elvarmvatten/\">Individuell mätning av varmvatten och el</a>. <br /><br /> <h4>Bredband ingår</h4>Bredband ingår i den angivna hyran. Läs mer under <a href=\"https://www.sssb.se/bredband-och-tv/\">Bredband och TV</a></div>\n",
+ "sistSedd": "2026-12-17T10:49:45+01:00",
+ "typ": "2 rum & kök",
+ "typOvergripande": "Studentlägenhet",
+ "vaning": "1",
+ "yta": 42
+}
