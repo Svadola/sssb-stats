@@ -1,0 +1,34 @@
+{
+ "adress": "David Bagares Gata 6 / 1203",
+ "bildFiler": [
+  {
+   "fil": "media/images/5b557eb2ace72edfcec2da42a633d47d852a9ba3.jpg",
+   "text": null
+  },
+  {
+   "fil": "media/images/ff9929ca168ef08f891a4f224686a2b4c416cfe3.jpg",
+   "text": "vatan_zoom_in_full"
+  }
+ ],
+ "deadline": "2027-01-04T16:00",
+ "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=6d3950706e494d74654c7871766556764a5a3469574153342b6533306d45384775412b777974306f4171513d",
+ "hiss": "Ja",
+ "hyra": "7 135",
+ "inflyttningDatum": "2027-02-01",
+ "kartURL": "https://maps.google.se/?q=David+Bagares+Gata+6+%2F+1203%2CStockholm",
+ "key": "3321-0604-003__2026-12-21",
+ "lat": 59.337334,
+ "lon": 18.068756,
+ "objektNr": "3321-0604-003",
+ "omrade": "Vätan",
+ "omradeKod": "Vätan",
+ "planlosningFil": "media/floorplans/3321-0604-003.pdf",
+ "planlosningUrl": "https://sssb.bim.cloud/HopaGetView4Object?CN=fmo_rentobj_i&FN=rentobj_id&SMP1=100&OF=PDF&TID=78&LN=Objektmarkering&psetId=14&MM1=1&MM2=0&DFS=0&MV=1&HLI1=0&FV=3321-0604-003",
+ "publiceratDatum": "2026-12-21",
+ "publiceringstexter": "",
+ "sistSedd": "2026-12-21T19:59:35+01:00",
+ "typ": "1 rum & pentry",
+ "typOvergripande": "Studentetta",
+ "vaning": "2",
+ "yta": 27
+}

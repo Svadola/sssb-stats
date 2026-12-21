@@ -163,6 +163,10 @@
   "lat": 59.3677028,
   "lon": 18.0153051
  },
+ "Hammarby Allé 78 C, Stockholm, Stockholm, Sweden": {
+  "lat": 59.3036774,
+  "lon": 18.0977024
+ },
  "Holländargatan 21 B, Stockholm, Stockholm, Sweden": {
   "lat": 59.3385979,
   "lon": 18.0583744
@@ -240,6 +244,10 @@
   "lon": 18.0251405
  },
  "Kungshamra 25 B, Solna, Stockholm, Sweden": {
+  "lat": 59.3819394,
+  "lon": 18.0251405
+ },
+ "Kungshamra 26 A, Solna, Stockholm, Sweden": {
   "lat": 59.3819394,
   "lon": 18.0251405
  },

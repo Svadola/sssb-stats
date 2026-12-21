@@ -1,0 +1,34 @@
+{
+ "adress": "Forskarbacken 19 / 1106",
+ "bildFiler": [
+  {
+   "fil": "media/images/cf873218536bc177c18dcf45872fa45e946206ec.jpg",
+   "text": null
+  },
+  {
+   "fil": "media/images/8cbde0d99a562eb49d312af5cc40eafe9701ed84.jpg",
+   "text": "lappkarrsberget_zoom_out_3_full"
+  }
+ ],
+ "deadline": "2027-01-04T16:00",
+ "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=4a6b694963422f6b46306e64464551572b364d6e4c596c69536a58547134614971433245677a5631715a553d",
+ "hiss": "Ja",
+ "hyra": "4 573",
+ "inflyttningDatum": "2027-02-01",
+ "kartURL": "https://maps.google.se/?q=Forskarbacken+19+%2F+1106%2CStockholm",
+ "key": "7505-0803-008__2026-12-21",
+ "lat": 59.370638,
+ "lon": 18.0640244,
+ "objektNr": "7505-0803-008",
+ "omrade": "Lappkärrsberget",
+ "omradeKod": "Lappis",
+ "planlosningFil": "media/floorplans/7505-0803-008.pdf",
+ "planlosningUrl": "https://sssb.bim.cloud/HopaGetView4Object?CN=fmo_rentobj_i&FN=rentobj_id&SMP1=100&OF=PDF&TID=78&LN=Objektmarkering&psetId=14&MM1=1&MM2=0&DFS=0&MV=1&HLI1=0&FV=7505-0803-008",
+ "publiceratDatum": "2026-12-21",
+ "publiceringstexter": "",
+ "sistSedd": "2026-12-21T19:59:35+01:00",
+ "typ": "1 rum & pentry",
+ "typOvergripande": "Studentetta",
+ "vaning": "1",
+ "yta": 18
+}
