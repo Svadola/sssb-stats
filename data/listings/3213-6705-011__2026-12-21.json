@@ -10,6 +10,7 @@
    "text": "apeln_zoom_in_full"
   }
  ],
+ "bokadStatus": "Denna bostad har bokats av 15 personer, varav den med flest ködagar just nu har 1141 ködagar.",
  "deadline": "2026-12-22T10:00",
  "detaljUrl": "http://minasidor.sssb.se/lediga-bostader/lagenhet/?refid=5870503246414d547a424a72354167764a615376396a684d59514b4b52743638454e2b55344b476a334c773d",
  "hiss": "Ja",
@@ -27,6 +28,11 @@
  "publiceratDatum": "2026-12-21",
  "publiceringstexter": "<div class=\"Publiceringstext FT WEBBFTPU\"><h4>Viktigt att ta del av innan du bokar</h4>I den här bostaden kan du bo max 4 år. Du behöver signera ett avstående från besittningsskydd i samband med signeringen av detta hyresavtal. Det är viktigt att du läser informationen under <a href=\"https://www.sssb.se/nyheter/renovering-pa-apeln/\">Renovering på Apeln</a> and <a href=\"https://www.sssb.se/vara-olika-hyresavtal/\">Våra olika typer av hyresavtal</a>.</div>\n",
  "sistSedd": "2026-12-22T09:52:58+01:00",
+ "slutresultat": {
+  "antal_sokande": 16,
+  "kodagar": 1422,
+  "ts": "2026-12-22T09:52:58+01:00"
+ },
  "typ": "2 rum & kök",
  "typOvergripande": "Studentlägenhet",
  "vaning": "3",
